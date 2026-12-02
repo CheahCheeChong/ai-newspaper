@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="edition-id" content="9a3de9039b3684e8">
+<meta name="edition-id" content="9e3f773bf5531613">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https: data:; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'sha256-of4a5U/6iHqxaUBdQx/LhHH/7UDjfizQCZLlAAsnYno='; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
@@ -81,6 +81,10 @@ radial-gradient(circle at 0 100%,var(--paper) 13px,transparent 14px),radial-grad
 .photo figcaption{color:var(--soft);font-size:12px}
 .story p{margin:0 0 12px}.story .why{padding:10px 14px;border-left:4px solid var(--taupe);background:#f1e5d8}
 .more{font:700 15px var(--slab)}
+.past{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px 16px;margin:4px 0 16px;padding:12px 0;border-top:1px solid var(--line);font-size:14px;scroll-margin-top:16px}
+.past h2{margin:0;font:700 13px var(--slab);letter-spacing:.14em;text-transform:uppercase}
+.past ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;list-style:none;margin:0;padding:0}
+.past ul a{color:var(--soft)}.past a:hover{color:var(--ink)}.past .latest{font:700 14px var(--slab);text-decoration:none}
 footer{padding-top:14px;border-top:4px double var(--rule);color:var(--soft);font-size:13px;text-align:center}
 @media(max-width:800px){.cols{grid-template-columns:1fr}.main{order:-1}.side{position:static}.mast{padding:0 0 64px}.social{right:50%;bottom:16px;transform:translateX(50%)}
 .dateline{grid-template-columns:1fr 1fr;gap:14px}.day{grid-column:1/-1;grid-row:1;justify-self:center}}
@@ -88,11 +92,11 @@ footer{padding-top:14px;border-top:4px double var(--rule);color:var(--soft);font
 nav a{flex:1 0 33%;padding:9px 6px;font-size:16px}.slide{display:block;min-height:0}.slide>img{position:static;height:auto;aspect-ratio:3/2}
 .panel{width:100%;min-width:0}.caption{position:relative;top:auto;left:auto;right:auto;margin:-18px 30px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slide{transition:none}}
-@media print{body{background:#fff}.top,.social,.arrows,.side,nav{display:none}.paper{filter:none}.cols{display:block}.story{break-inside:avoid}}
+@media print{body{background:#fff}.top,.social,.arrows,.side,nav,.past{display:none}.paper{filter:none}.cols{display:block}.story{break-inside:avoid}}
 </style>
 </head>
 <body id="top">
-<div class="top"><p><b>The News</b> - Daily AI News</p><a href="#stories" data-story>Stories</a><a href="#headlines">Headlines</a>
+<div class="top"><p><b>The News</b> - Daily AI News</p><a href="#stories" data-story>Stories</a><a href="#headlines">Headlines</a><a href="#past">Past editions</a>
 <input id="search" type="search" placeholder="Search" aria-label="Search this edition" hidden></div>
 <div class="paper"><div class="sheet">
 <header class="mast"><h1 aria-label="The News"><span>The</span><svg class="crest" viewBox="0 0 120 84" aria-hidden="true"><defs><g id="scroll" fill="none" stroke="#111" stroke-width="2.7" stroke-linecap="round">
@@ -164,6 +168,7 @@ nav a{flex:1 0 33%;padding:9px 6px;font-size:16px}.slide{display:block;min-heigh
 <li><a href="#story-4" data-story><time datetime="2026-12-01">1 Dec 2026</time><b>Google DeepMind releases CellGemma to predict how cells respond to treatments</b></a></li>
 <li><a href="#story-5" data-story><time datetime="2026-12-01">1 Dec 2026</time><b>New safety tests find big differences in how often AI agents cheat</b></a></li></ul></aside>
 </div>
+<section class="past" id="past" aria-label="Editions"><a class="latest" href="./">Latest edition &#8250;</a><h2>Past editions</h2><ul><li><a href="2026-12-01.html"><time datetime="2026-12-01">1 Dec 2026</time></a></li></ul></section>
 <footer>AI-assisted summaries. Follow the source links for the full stories. Photos belong to their owners.</footer>
 </div></div>
 <script>(() => {
